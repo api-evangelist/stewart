@@ -64,4 +64,91 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Stewart is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio) and added to the network as a stub for full-pipeline profiling.
+Stewart is a trusted title and real estate services company offering title insurance, closing and escrow, and related financial services across the United States. It serves home buyers, sellers, mortgage lenders, real estate agents, developers, and commercial clients, providing comprehensive solutions for property transactions, risk management, and insurance. The company emphasizes technology-driven processes, sustainability, and customer-focused support to streamline real estate closings and protect stakeholder interests.
+
+**Areas:** Title Insurance · Closing · Escrow · Underwriting · Appraisal · Real Estate · Mortgage Lenders · Title Agents
+
+## Stewart on APIs.io
+
+Everything profiled for Stewart is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/stewart/](https://apis.io/providers/stewart/)** — or go straight to one of the APIs or properties below.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Stewart Domain Security](https://apis.io/security/stewart/stewart-domain-security/)
+- [Stewart Vulnerability Disclosure](https://apis.io/security/stewart/stewart-vulnerability-disclosure/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.stewart.com/en/)
+- [Documentation](https://developer.stewart.com/)
+- [Security](https://www.stewart.com/en/vdp\)
+- [Terms of service](https://www.stewart.com/en/terms-of-use)
+- [Privacy policy](https://www.stewart.com/en/privacy)
+
+## API Evangelist rating
+
+**Kin Score 12.7** — emerging · rubric 0.30.0 · scored 2026-12-18
+
+| Facet | Score |
+|---|---|
+| Discoverability | 60.7 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 17.0 |
+
+**Agent readiness 3.0** — human-only
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 17.5** — Insurance
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/stewart/](https://apis.io/providers/stewart/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Stewart: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/stewart/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
